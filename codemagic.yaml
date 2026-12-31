@@ -1,0 +1,10 @@
+workflows:
+  ios-sim-build:
+    name: Build iOS Simulator
+    environment:
+      xcode: latest
+    scripts:
+      - name: Flutter build for simulator
+        script: flutter build ios --simulator --no-codesign
+    artifacts:
+      - build/ios/iphonesimulator/**/*.app
