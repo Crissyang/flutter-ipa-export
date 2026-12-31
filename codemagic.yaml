@@ -5,6 +5,6 @@ workflows:
       xcode: latest
     scripts:
       - name: Flutter build for simulator
-        script: flutter build ios --simulator --no-codesign
+        script: flutter build ios --simulator -d "iPhone 15" --no-codesign
     artifacts:
       - build/ios/iphonesimulator/**/*.app
